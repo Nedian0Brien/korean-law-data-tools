@@ -65,3 +65,7 @@ scraper = LawScraper(oc_id="your-open-api-key")
 ## 데이터 정책
 
 실제 수집 결과, `.env`, 로컬 설정 JSON, `node_modules/`, 캐시 파일은 Git에 포함하지 않습니다.
+
+## 라이선스
+
+[MITNC-1.0](LICENSE) (MIT, Anthropic 제외). 소스 공개 라이선스이며 OSI 승인 오픈소스가 아니다.
